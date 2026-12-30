@@ -1,0 +1,281 @@
+/* ================================
+   STYLE PORTFOLIO BARA
+   ================================ */
+
+:root {
+    --accent: #6758e8;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    color: var(--bs-body-color);
+}
+
+/* Warna teks dan latar */
+.fg-primary {
+    color: var(--accent) !important;
+}
+
+.fg-2 {
+    color: var(--bs-secondary-color) !important;
+}
+
+.fg-3 {
+    color: var(--bs-tertiary-color) !important;
+}
+
+.fg-body {
+    color: var(--bs-body-color) !important;
+}
+
+.bg-1 {
+    background: var(--bs-tertiary-bg) !important;
+}
+
+.bg-subtle-primary {
+    background: rgba(103, 88, 232, .12) !important;
+}
+
+.bg-subtle-success {
+    background: rgba(25, 135, 84, .12) !important;
+}
+
+.fg-emphasis-success {
+    color: var(--bs-success-text-emphasis) !important;
+}
+
+.border-subtle-success {
+    border-color: var(--bs-success-border-subtle) !important;
+}
+
+.border-y {
+    border-top: 1px solid var(--bs-border-color);
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+/* Ukuran dan jarak tambahan */
+.py-11 {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.mb-9 {
+    margin-bottom: 3.5rem;
+}
+
+.mb-7 {
+    margin-bottom: 2.5rem;
+}
+
+.p-6 {
+    padding: 2rem !important;
+}
+
+.g-6 {
+    --bs-gutter-x: 2rem;
+    --bs-gutter-y: 2rem;
+}
+
+.gy-7 {
+    --bs-gutter-y: 3rem;
+}
+
+.gx-7 {
+    --bs-gutter-x: 3rem;
+}
+
+.gap-6 {
+    gap: 2rem !important;
+}
+
+.gap-7 {
+    gap: 3rem !important;
+}
+
+/* Radius dan tipografi */
+.rounded-6 {
+    border-radius: .75rem !important;
+}
+
+.rounded-7 {
+    border-radius: 1rem !important;
+}
+
+.rounded-8 {
+    border-radius: 1.25rem !important;
+}
+
+.rounded-9 {
+    border-radius: 1.5rem !important;
+}
+
+.fs-xs {
+    font-size: .75rem !important;
+}
+
+.fs-sm {
+    font-size: .875rem !important;
+}
+
+.fs-lg {
+    font-size: 1.25rem !important;
+}
+
+.fs-3xl {
+    font-size: clamp(2rem, 4vw, 3rem) !important;
+}
+
+/* Navigasi */
+.navbar-brand {
+    letter-spacing: -.04em;
+}
+
+.navbar .nav-link {
+    transition: color .2s ease, background-color .2s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--accent) !important;
+}
+
+/* Bagian pembuka */
+.hero {
+    padding: 7rem 0;
+
+    background-image:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(103, 88, 232, .08),
+            transparent 35%
+        );
+}
+
+/* Foto profil */
+.profile-img {
+    display: inline-block;
+
+    width: 100%;
+    max-width: 340px;
+    height: 420px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 1.5rem;
+    border: 5px solid var(--bs-body-bg);
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .16);
+}
+
+/* Kartu */
+.card {
+    background-color: var(--bs-body-bg);
+    border-color: var(--bs-border-color);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+#about .card:hover,
+#projects .card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 1rem 2rem rgba(0, 0, 0, .09) !important;
+}
+
+/* Gambar proyek */
+#projects img {
+    width: 100%;
+    display: block;
+
+    object-fit: cover;
+    aspect-ratio: 16 / 9;
+}
+
+#projects .card {
+    overflow: hidden;
+}
+
+#projects .row.g-0 img {
+    height: 100%;
+    min-height: 280px;
+}
+
+/* Tombol */
+.btn-primary {
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+
+    --bs-btn-hover-bg: #5546d4;
+    --bs-btn-hover-border-color: #5546d4;
+
+    --bs-btn-active-bg: #4b3cc6;
+    --bs-btn-active-border-color: #4b3cc6;
+}
+
+/* Label proyek */
+.badge-subtle {
+    color: var(--accent);
+    background: rgba(103, 88, 232, .12);
+}
+
+.badge-outline {
+    color: var(--bs-secondary-color);
+    border: 1px solid var(--bs-border-color);
+}
+
+/* Form kontak */
+.form-control {
+    padding: .8rem 1rem;
+}
+
+.form-control:focus {
+    border-color: var(--accent);
+
+    box-shadow:
+        0 0 0 .2rem rgba(103, 88, 232, .15);
+}
+
+footer a:hover {
+    color: var(--accent) !important;
+}
+
+/* Tampilan tablet */
+@media (max-width: 991.98px) {
+    .navbar .btn[data-theme-toggle] {
+        margin-top: .75rem;
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 767.98px) {
+
+    .hero {
+        padding: 4rem 0;
+        text-align: center;
+    }
+
+    .profile-img {
+        max-width: 280px;
+        height: 340px;
+    }
+
+    .py-11 {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    .p-6 {
+        padding: 1.5rem !important;
+    }
+
+    #projects .row.g-0 img {
+        min-height: 220px;
+    }
+}
